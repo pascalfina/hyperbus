@@ -5,7 +5,7 @@
 package hyperbus_pkg;
 
     // The register map and physical interface expose every supported chip select.
-    localparam int unsigned HyperNumChips = 8;
+    localparam int unsigned HyperNumChips = 1;
 
     ////////////////////////////
     // Host-side transaction //
